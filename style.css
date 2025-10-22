@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+    width: 50px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    background: red;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background: blue;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+body {
+    height: 2000px;
+}
+
+.container {
+    background-color: #00c;
+    padding: 20px;
+    height: 400px;
+    display: flex;
+    /* gap: 20px 10px; */
+    /* justify-content: center; */
+    align-items: flex-start;
+    /*
+    flex-direction: column;
+    flex-wrap: wrap-reverse; */
+    /* flex-flow: row wrap-reverse; */
+    /* align-content: flex-start; */
+}
+
+.child {
+    padding: 15px;
+    text-align: center;
+    background-color: #fff;
+
+}
+
+.one {
+    /* flex-grow: 1; */
+    background-color: rgb(170, 202, 8);
+    flex-shrink: 5;
+    flex-basis: 200px;
+}
+
+.two {
+    flex-grow: 1;
+    background-color: #421;
+    flex-basis: 200px;
+    width: 300px;
+    /* flex-shrink: 1; */
+}
+
+.three {
+    /* flex-grow: 5; */
+    flex-basis: 200px;
+    flex-shrink: 1;
+    background-color: #09c;
+}
+
+.four {
+    flex-grow: 1;
+    flex-basis: 200px;
+    flex-shrink: 3;
+    background-color: #458;
+
+}
+
+.five {
+    flex-shrink: 2;
+    flex-basis: 200px;
+    /* flex-grow: 1; */
+    background-color: lightslategrey;
+    flex: 1;
+}
